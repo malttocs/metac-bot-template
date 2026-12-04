@@ -726,7 +726,7 @@ if __name__ == "__main__":
                 allowed_tries=2,
             ),
             "summarizer": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
-            "researcher": "asknews/news-summaries",
+            "researcher": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
             "parser": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
         },
     )
